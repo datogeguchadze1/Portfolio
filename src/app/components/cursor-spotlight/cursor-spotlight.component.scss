@@ -1,0 +1,25 @@
+.spotlight-wrapper {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  transition: opacity 500ms ease;
+  z-index: 1;
+}
+
+.layer-gradient {
+  position: absolute;
+  inset: 0;
+}
+
+.inner-gradient {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 70% 60% at 30% 40%, oklch(0.65 0.22 295 / 0.45), transparent 60%),
+    radial-gradient(ellipse 60% 60% at 75% 65%, oklch(0.82 0.17 195 / 0.4), transparent 60%);
+}
+
+.layer-glow {
+  position: absolute;
+  inset: 0;
+}

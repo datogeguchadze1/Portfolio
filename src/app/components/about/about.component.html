@@ -1,0 +1,42 @@
+<section id="about" class="section">
+  <div class="container">
+    <app-section-heading index="01" [label]="lang.t().aboutHeading" />
+
+    <div class="about-grid">
+      <div class="about-text">
+        <p>{{ lang.t().aboutBio }}</p>
+        <p>{{ lang.t().aboutBio2 }}</p>
+      </div>
+
+      <ul class="facts-list">
+        <li class="fact-card">
+          <span class="fact-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <div>
+            <div class="fact-label font-mono">{{ lang.t().aboutLabelLocation }}</div>
+            <div class="fact-value">{{ location }}</div>
+          </div>
+        </li>
+        <li class="fact-card">
+          <span class="fact-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </span>
+          <div>
+            <div class="fact-label font-mono">{{ lang.t().aboutLabelLearning }}</div>
+            <div class="fact-value">{{ learning }}</div>
+          </div>
+        </li>
+        <li class="fact-card">
+          <span class="fact-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+          </span>
+          <div>
+            <div class="fact-label font-mono">{{ lang.t().aboutLabelFocus }}</div>
+            <div class="fact-value">Angular / Web</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,14 @@
+<div
+  #spotlightEl
+  aria-hidden="true"
+  class="spotlight-wrapper"
+  [style.opacity]="active() ? 1 : 0.35"
+>
+  <!-- Gradient background layer (cyan + violet ellipses) — revealed by mask -->
+  <div class="spotlight-reveal-fixed layer-gradient">
+    <div class="inner-gradient"></div>
+  </div>
+
+  <!-- Glow layer — soft radial light that follows cursor -->
+  <div class="spotlight-glow-fixed layer-glow"></div>
+</div>

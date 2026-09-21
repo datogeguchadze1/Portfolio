@@ -1,0 +1,54 @@
+<section class="hero">
+  <div class="hero-inner" [class.visible]="visible()">
+    <div class="hero-text">
+      <p class="hero-tag font-mono anim-item delay-0">{{ lang.t().heroTag }}</p>
+
+      <h1 class="hero-title anim-item delay-1">
+        Dato Geguchadze.<br>
+        <span class="gradient-text">{{ lang.t().heroTitle2 }}</span>
+      </h1>
+
+      <div class="hero-actions anim-item delay-3">
+        <a href="#projects" class="btn-primary glow-shadow">
+          {{ lang.t().heroBtnProjects }}
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#contact" class="btn-outline">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          {{ lang.t().heroBtnContact }}
+        </a>
+      </div>
+
+    </div>
+
+    <div class="hero-code-wrap anim-item delay-2">
+      <div class="code-glow"></div>
+      <div class="code-window">
+        <div class="code-titlebar">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+          <span class="code-filename font-mono">developer.ts</span>
+        </div>
+        <div class="code-body">
+          <div class="line-numbers">
+            @for (line of codeLines; track $index) {
+              <div>{{ $index + 1 }}</div>
+            }
+          </div>
+          <div class="code-lines">
+            @for (line of codeLines; track $index) {
+              <div class="code-line" [style.animation-delay]="(0.6 + $index * 0.08) + 's'">
+                <span class="indent">{{ getIndent(line.indent) }}</span>
+                @for (tok of line.tokens; track $index) {
+                  <span [class]="'tok-' + tok.c">{{ tok.t }}</span>
+                }
+              </div>
+            }
+            <div class="code-line cursor-line" style="animation-delay:1.5s"><span class="cursor-blink"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

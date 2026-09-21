@@ -1,0 +1,18 @@
+<section id="skills" class="section">
+  <div class="container">
+    <app-section-heading index="02" [label]="lang.t().skillsHeading" />
+
+    <div class="skills-grid">
+      @for (group of groups; track group.label) {
+        <div class="skill-group card-shadow">
+          <h3 class="group-label font-mono">// {{ group.label | lowercase }}</h3>
+          <ul class="skill-tags">
+            @for (skill of group.items; track skill.name) {
+              <li class="skill-tag">{{ skill.name }}</li>
+            }
+          </ul>
+        </div>
+      }
+    </div>
+  </div>
+</section>
