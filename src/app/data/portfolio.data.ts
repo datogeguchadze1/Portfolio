@@ -35,7 +35,6 @@ export const skills: Skill[] = [
   { name: 'Visual Studio',category: 'Tools' },
   { name: 'n8n',          category: 'Tools' },
   { name: 'REST API',     category: 'Backend' },
-  { name: 'Node.js',      category: 'Backend' },
 ];
 
 export const projects: Project[] = [
@@ -68,5 +67,19 @@ export const projects: Project[] = [
     tags: ['HTML', 'CSS', 'JavaScript'],
     liveUrl: 'https://step-everest-v1.netlify.app/',
     accent: 'cyan',
+  },
+  {
+    title: 'LAST — Samurai',
+    descKey: 'samuraiDesc',
+    tags: ['HTML', 'CSS', 'TypeScript'],
+    liveUrl: 'https://samurai-project.netlify.app/',
+    accent: 'violet',
+  },
+  {
+    title: 'Dust & Reckoning',
+    descKey: 'westernDesc',
+    tags: ['HTML', 'CSS', 'TypeScript'],
+    liveUrl: 'https://western-style.netlify.app/',
+    accent: 'mixed',
   },
 ];

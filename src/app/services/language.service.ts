@@ -41,6 +41,8 @@ export interface Translations {
   weatherDesc: string;
   todoDesc: string;
   everestDesc: string;
+  samuraiDesc: string;
+  westernDesc: string;
 }
 
 const KA: Translations = {
@@ -74,7 +76,9 @@ const KA: Translations = {
   shopDesc: 'სრულფასოვანი ონლაინ მაღაზია პროდუქტების გვერდებით, კალათით და ფილტრაციით. Angular-ზე აგებული.',
   weatherDesc: 'ამინდის პროგნოზის აპლიკაცია, რომელიც რეალურ დროში მოიპოვებს ამინდის ინფორმაციას ნებისმიერი ქალაქისთვის.',
   todoDesc: 'დავალებების მართვის მარტივი და მოხერხებული აპლიკაცია. ადგილობრივ მეხსიერებაში ინახავს მონაცემებს.',
-  everestDesc: 'თანამედროვე მრავალგვერდიანი ვებსაიტი, შექმნილი HTML, CSS და JavaScript-ის გამოყენებით.'
+  everestDesc: 'თანამედროვე მრავალგვერდიანი ვებსაიტი, შექმნილი HTML, CSS და JavaScript-ის გამოყენებით.',
+  samuraiDesc: 'კინემატოგრაფიული ლენდინგ გვერდი სამურაების თემაზე — ანიმირებული სქროლი, პერსონაჟების გალერეა და ატმოსფერული დიზაინი.',
+  westernDesc: 'ვესტერნის სტილის კინემატოგრაფიული საიტი — სცენარზე აგებული სთორითელინგი, სქროლ-ანიმაციები და პერსონაჟთა გალერეა.'
 };
 
 const EN: Translations = {
@@ -109,6 +113,8 @@ const EN: Translations = {
   weatherDesc: 'A weather forecast app that fetches real-time weather data for any city using a REST API.',
   todoDesc: 'A simple and intuitive task management app that saves data to local storage.',
   everestDesc: 'IT Academy Step project — a multi-page website fully responsive across all screen sizes.',
+  samuraiDesc: 'A cinematic samurai-themed landing page with animated scroll storytelling, a character gallery, and moody visual design.',
+  westernDesc: 'A cinematic western-styled site built around narrative scroll storytelling, animations, and a cast of characters.',
 };
 
 @Injectable({ providedIn: 'root' })
