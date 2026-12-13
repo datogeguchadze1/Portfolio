@@ -5,7 +5,7 @@ export interface Skill {
 
 export interface Project {
   title: string;
-  descKey: 'veloceDesc' | 'railwayDesc' | 'shopDesc' | 'weatherDesc' | 'everestDesc' | 'todoDesc';
+  descKey: 'lanternDesc' | 'veloceDesc' | 'railwayDesc' | 'shopDesc' | 'weatherDesc' | 'everestDesc' | 'todoDesc';
   tags: string[];
   liveUrl?: string;
   repoUrl?: string;
@@ -43,6 +43,13 @@ export const skills: Skill[] = [
 ];
 
 export const projects: Project[] = [
+  {
+    // Repo is private and not deployed yet, so the card has no links for now
+    title: 'Lantern',
+    descKey: 'lanternDesc',
+    tags: ['React', 'TypeScript', 'ASP.NET Core', 'EF Core', 'SQL Server'],
+    accent: 'mixed',
+  },
   {
     title: 'VELOCE Garage',
     descKey: 'veloceDesc',
