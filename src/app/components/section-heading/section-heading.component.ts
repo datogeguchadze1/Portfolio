@@ -1,10 +1,8 @@
 import { Component, Input } from '@angular/core';
-import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-section-heading',
   standalone: true,
-  imports: [CommonModule],
   template: `
     <div class="section-heading">
       <h2 class="section-title">

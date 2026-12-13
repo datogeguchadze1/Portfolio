@@ -1,5 +1,5 @@
 import { Component, inject } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { LowerCasePipe } from '@angular/common';
 import { SectionHeadingComponent } from '../section-heading/section-heading.component';
 import { skills } from '../../data/portfolio.data';
 import { LanguageService } from '../../services/language.service';
@@ -7,7 +7,7 @@ import { LanguageService } from '../../services/language.service';
 @Component({
   selector: 'app-skills',
   standalone: true,
-  imports: [CommonModule, SectionHeadingComponent],
+  imports: [LowerCasePipe, SectionHeadingComponent],
   templateUrl: './skills.component.html',
   styleUrls: ['./skills.component.scss'],
 })

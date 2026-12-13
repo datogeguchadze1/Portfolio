@@ -1,5 +1,4 @@
 import { Component, inject } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { SectionHeadingComponent } from '../section-heading/section-heading.component';
 import { projects, type Project } from '../../data/portfolio.data';
 import { LanguageService, Translations } from '../../services/language.service';
@@ -7,7 +6,7 @@ import { LanguageService, Translations } from '../../services/language.service';
 @Component({
   selector: 'app-projects',
   standalone: true,
-  imports: [CommonModule, SectionHeadingComponent],
+  imports: [SectionHeadingComponent],
   templateUrl: './projects.component.html',
   styleUrls: ['./projects.component.scss'],
 })

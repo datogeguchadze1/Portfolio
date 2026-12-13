@@ -1,4 +1,4 @@
-import { Injectable, signal, computed } from '@angular/core';
+import { Injectable, signal, computed, effect } from '@angular/core';
 
 export type Lang = 'ka' | 'en';
 
@@ -41,8 +41,8 @@ export interface Translations {
   weatherDesc: string;
   todoDesc: string;
   everestDesc: string;
-  samuraiDesc: string;
-  westernDesc: string;
+  railwayDesc: string;
+  veloceDesc: string;
 }
 
 const KA: Translations = {
@@ -77,8 +77,8 @@ const KA: Translations = {
   weatherDesc: 'ამინდის პროგნოზის აპლიკაცია, რომელიც რეალურ დროში მოიპოვებს ამინდის ინფორმაციას ნებისმიერი ქალაქისთვის.',
   todoDesc: 'დავალებების მართვის მარტივი და მოხერხებული აპლიკაცია. ადგილობრივ მეხსიერებაში ინახავს მონაცემებს.',
   everestDesc: 'თანამედროვე მრავალგვერდიანი ვებსაიტი, შექმნილი HTML, CSS და JavaScript-ის გამოყენებით.',
-  samuraiDesc: 'კინემატოგრაფიული ლენდინგ გვერდი სამურაების თემაზე — ანიმირებული სქროლი, პერსონაჟების გალერეა და ატმოსფერული დიზაინი.',
-  westernDesc: 'ვესტერნის სტილის კინემატოგრაფიული საიტი — სცენარზე აგებული სთორითელინგი, სქროლ-ანიმაციები და პერსონაჟთა გალერეა.'
+  railwayDesc: 'მატარებლის ბილეთების დაჯავშნის აპლიკაცია Angular 21-ზე: მარშრუტები და განრიგი, ვაგონში ადგილის არჩევა, რეგისტრაცია და ავტორიზაცია JWT ტოკენებით, დაცული გვერდები და HTTP interceptor.',
+  veloceDesc: 'ინტერაქტიული 3D ავტო-კატალოგი 21 მანქანით: გააღე კარები, ჩაჯექი სალონში, შეცვალე ტუნინგი და გაიარე ტესტ-დრაივი სამ ტრასაზე. C# ბექენდი (ASP.NET Core, SQL Server) ანგარიშებით, ლიდერბორდით და ადმინ-პანელით.'
 };
 
 const EN: Translations = {
@@ -113,19 +113,43 @@ const EN: Translations = {
   weatherDesc: 'A weather forecast app that fetches real-time weather data for any city using a REST API.',
   todoDesc: 'A simple and intuitive task management app that saves data to local storage.',
   everestDesc: 'IT Academy Step project — a multi-page website fully responsive across all screen sizes.',
-  samuraiDesc: 'A cinematic samurai-themed landing page with animated scroll storytelling, a character gallery, and moody visual design.',
-  westernDesc: 'A cinematic western-styled site built around narrative scroll storytelling, animations, and a cast of characters.',
+  railwayDesc: 'A train ticket booking app built with Angular 21: routes and schedules, seat selection per wagon, a full JWT auth flow with token refresh, route guards and an HTTP interceptor.',
+  veloceDesc: 'An interactive 3D car catalog with 21 models: open the doors, sit inside, tune the car and test-drive it on three tracks. C# backend (ASP.NET Core, SQL Server) with accounts, a shared leaderboard and an admin panel.',
 };
+
+const STORAGE_KEY = 'lang';
+
+function readSavedLang(): Lang {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    return saved === 'en' || saved === 'ka' ? saved : 'ka';
+  } catch {
+    return 'ka';
+  }
+}
 
 @Injectable({ providedIn: 'root' })
 export class LanguageService {
-  private _lang = signal<Lang>('ka');
+  private _lang = signal<Lang>(readSavedLang());
 
   lang = this._lang.asReadonly();
 
   isGeo = computed(() => this._lang() === 'ka');
 
   t = computed<Translations>(() => this._lang() === 'ka' ? KA : EN);
+
+  constructor() {
+    // Keep <html lang> in sync and remember the choice between visits
+    effect(() => {
+      const lang = this._lang();
+      document.documentElement.lang = lang;
+      try {
+        localStorage.setItem(STORAGE_KEY, lang);
+      } catch {
+        // storage can be unavailable (private mode); the toggle still works
+      }
+    });
+  }
 
   toggle(): void {
     this._lang.update(l => l === 'ka' ? 'en' : 'ka');

@@ -1,5 +1,4 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { CursorSpotlightComponent } from './components/cursor-spotlight/cursor-spotlight.component';
 import { NavComponent } from './components/nav/nav.component';
 import { HeroComponent } from './components/hero/hero.component';
@@ -12,7 +11,6 @@ import { ContactComponent } from './components/contact/contact.component';
   selector: 'app-root',
   standalone: true,
   imports: [
-    CommonModule,
     CursorSpotlightComponent,
     NavComponent,
     HeroComponent,

@@ -1,15 +1,35 @@
 <!doctype html>
-<html lang="en">
+<html lang="ka">
 <head>
   <meta charset="utf-8">
-  <title>Portfolio</title>
+  <title>Dato Geguchadze | Junior Fullstack Developer</title>
+  <meta name="description" content="Dato Geguchadze, Junior Fullstack Developer from Georgia. Angular, React, TypeScript, C# and ASP.NET Core projects.">
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1220">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="canonical" href="https://dato-portfolio.netlify.app/">
+
+  <!-- Link previews (Facebook, LinkedIn, Messenger, Telegram, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dato-portfolio.netlify.app/">
+  <meta property="og:title" content="Dato Geguchadze | Junior Fullstack Developer">
+  <meta property="og:description" content="Angular, React, TypeScript, C# and ASP.NET Core projects.">
+  <meta name="twitter:card" content="summary">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 </head>
 <body>
+  <!-- Apply the saved theme before the app starts, so the page doesn't flash -->
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'light') document.body.classList.add('light-theme');
+      var savedLang = localStorage.getItem('lang');
+      if (savedLang === 'en' || savedLang === 'ka') document.documentElement.lang = savedLang;
+    } catch (e) {}
+  </script>
   <app-root></app-root>
 </body>
 </html>
