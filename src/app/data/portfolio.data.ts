@@ -44,9 +44,9 @@ export const skills: Skill[] = [
 
 export const projects: Project[] = [
   {
-    // Repo is private and not deployed yet, so the card has no links for now
     title: 'Lantern',
     descKey: 'lanternDesc',
+    repoUrl: 'https://github.com/datogeguchadze1/city-quest-explorer',
     tags: ['React', 'TypeScript', 'ASP.NET Core', 'EF Core', 'SQL Server'],
     accent: 'mixed',
   },
