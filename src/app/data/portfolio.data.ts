@@ -5,7 +5,7 @@ export interface Skill {
 
 export interface Project {
   title: string;
-  descKey: 'lanternDesc' | 'veloceDesc' | 'railwayDesc' | 'shopDesc' | 'weatherDesc' | 'everestDesc' | 'todoDesc';
+  descKey: 'lanternDesc' | 'veloceDesc' | 'railwayDesc' | 'shopDesc' | 'weatherDesc' | 'everestDesc';
   tags: string[];
   liveUrl?: string;
   repoUrl?: string;
@@ -55,8 +55,8 @@ export const projects: Project[] = [
     title: 'VELOCE Garage',
     descKey: 'veloceDesc',
     tags: ['JavaScript', 'Three.js', 'C#', 'ASP.NET Core', 'SQL Server'],
-    liveUrl: 'https://datogeguchadze1.github.io/veloce-car-site/',
-    repoUrl: 'https://github.com/datogeguchadze1/veloce-car-site',
+    liveUrl: 'https://datogeguchadze1.github.io/CarHub/',
+    repoUrl: 'https://github.com/datogeguchadze1/CarHub',
     localImage: 'veloce-preview.png',
     accent: 'cyan',
   },
@@ -92,12 +92,5 @@ export const projects: Project[] = [
     liveUrl: 'https://step-everest-v1.netlify.app/',
     repoUrl: 'https://github.com/datogeguchadze1/everrest',
     accent: 'violet',
-  },
-  {
-    title: 'Todo App',
-    descKey: 'todoDesc',
-    tags: ['JavaScript', 'HTML', 'CSS'],
-    liveUrl: 'https://homework-todo-v1.netlify.app/',
-    accent: 'mixed',
   },
 ];

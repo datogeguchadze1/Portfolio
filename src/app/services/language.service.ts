@@ -39,7 +39,6 @@ export interface Translations {
   // Project descriptions
   shopDesc: string;
   weatherDesc: string;
-  todoDesc: string;
   everestDesc: string;
   railwayDesc: string;
   lanternDesc: string;
@@ -76,7 +75,6 @@ const KA: Translations = {
 
   shopDesc: 'სრულფასოვანი ონლაინ მაღაზია პროდუქტების გვერდებით, კალათით და ფილტრაციით. Angular-ზე აგებული.',
   weatherDesc: 'ამინდის პროგნოზის აპლიკაცია, რომელიც რეალურ დროში მოიპოვებს ამინდის ინფორმაციას ნებისმიერი ქალაქისთვის.',
-  todoDesc: 'დავალებების მართვის მარტივი და მოხერხებული აპლიკაცია. ადგილობრივ მეხსიერებაში ინახავს მონაცემებს.',
   everestDesc: 'თანამედროვე მრავალგვერდიანი ვებსაიტი, შექმნილი HTML, CSS და JavaScript-ის გამოყენებით.',
   lanternDesc: 'ქალაქის დასათვალიერებელი თამაში თბილისის, რუსთავისა და ბათუმისთვის: ყოველდღიური კვესტები რუკაზე სამ სირთულეზე, ფოტო-დადასტურება, სერიები, ბეჯები და ლიდერბორდი. React-ის ფრონტენდი და ASP.NET Core-ის ბექენდი EF Core-ით, SQL Server-ით და Google-ით შესვლით.',
   railwayDesc: 'მატარებლის ბილეთების დაჯავშნის აპლიკაცია Angular 21-ზე: მარშრუტები და განრიგი, ვაგონში ადგილის არჩევა, რეგისტრაცია და ავტორიზაცია JWT ტოკენებით, დაცული გვერდები და HTTP interceptor.',
@@ -113,7 +111,6 @@ const EN: Translations = {
 
   shopDesc: 'A full-featured online store with product pages, shopping cart, and filtering. Built with Angular.',
   weatherDesc: 'A weather forecast app that fetches real-time weather data for any city using a REST API.',
-  todoDesc: 'A simple and intuitive task management app that saves data to local storage.',
   everestDesc: 'IT Academy Step project — a multi-page website fully responsive across all screen sizes.',
   lanternDesc: 'A gamified city-exploration app for Tbilisi, Rustavi and Batumi: daily map-based quests at three difficulty levels, photo proof, streaks, badges and a leaderboard. React frontend with an ASP.NET Core backend, EF Core, SQL Server and Google sign-in.',
   railwayDesc: 'A train ticket booking app built with Angular 21: routes and schedules, seat selection per wagon, a full JWT auth flow with token refresh, route guards and an HTTP interceptor.',
