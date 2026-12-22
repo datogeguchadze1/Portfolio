@@ -46,9 +46,10 @@ export const projects: Project[] = [
   {
     title: 'Lantern',
     descKey: 'lanternDesc',
-    repoUrl: 'https://github.com/datogeguchadze1/city-quest-explorer',
+    liveUrl: 'https://lanternquest-theta.vercel.app/',
+    repoUrl: 'https://github.com/datogeguchadze1/CityExplorer',
     localImage: 'lantern-preview.png',
-    tags: ['React', 'TypeScript', 'ASP.NET Core', 'EF Core', 'SQL Server'],
+    tags: ['React', 'TypeScript', 'ASP.NET Core', 'EF Core', 'PostgreSQL', 'Docker'],
     accent: 'mixed',
   },
   {

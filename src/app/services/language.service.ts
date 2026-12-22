@@ -76,7 +76,7 @@ const KA: Translations = {
   shopDesc: 'სრულფასოვანი ონლაინ მაღაზია პროდუქტების გვერდებით, კალათით და ფილტრაციით. Angular-ზე აგებული.',
   weatherDesc: 'ამინდის პროგნოზის აპლიკაცია, რომელიც რეალურ დროში მოიპოვებს ამინდის ინფორმაციას ნებისმიერი ქალაქისთვის.',
   everestDesc: 'თანამედროვე მრავალგვერდიანი ვებსაიტი, შექმნილი HTML, CSS და JavaScript-ის გამოყენებით.',
-  lanternDesc: 'ქალაქის დასათვალიერებელი თამაში თბილისის, რუსთავისა და ბათუმისთვის: ყოველდღიური კვესტები რუკაზე სამ სირთულეზე, ფოტო-დადასტურება, სერიები, ბეჯები და ლიდერბორდი. React-ის ფრონტენდი და ASP.NET Core-ის ბექენდი EF Core-ით, SQL Server-ით და Google-ით შესვლით.',
+  lanternDesc: 'ქალაქის დასათვალიერებელი თამაში თბილისისთვის: ყოველდღე სამი ახალი კვესტი რუკაზე შენს ახლოს, სამ სირთულეზე, ფოტო-დადასტურებით, რომელსაც სერვერი ამოწმებს (GPS-მანძილი, გამეორებული ფოტოს აღმოჩენა), ასევე სერიები, კვირისა და სეზონის რეიტინგები და უფასო საფეხმავლო ტურები. React-ისა და TypeScript-ის ფრონტენდი Vercel-ზე, ASP.NET Core-ის API Docker-ში, EF Core-ით და PostgreSQL-ით (Supabase).',
   railwayDesc: 'მატარებლის ბილეთების დაჯავშნის აპლიკაცია Angular 21-ზე: მარშრუტები და განრიგი, ვაგონში ადგილის არჩევა, რეგისტრაცია და ავტორიზაცია JWT ტოკენებით, დაცული გვერდები და HTTP interceptor.',
   veloceDesc: 'ინტერაქტიული 3D ავტო-კატალოგი 21 მანქანით: გააღე კარები, ჩაჯექი სალონში, შეცვალე ტუნინგი და გაიარე ტესტ-დრაივი სამ ტრასაზე. C# ბექენდი (ASP.NET Core, SQL Server) ანგარიშებით, ლიდერბორდით და ადმინ-პანელით.'
 };
@@ -112,7 +112,7 @@ const EN: Translations = {
   shopDesc: 'A full-featured online store with product pages, shopping cart, and filtering. Built with Angular.',
   weatherDesc: 'A weather forecast app that fetches real-time weather data for any city using a REST API.',
   everestDesc: 'IT Academy Step project — a multi-page website fully responsive across all screen sizes.',
-  lanternDesc: 'A gamified city-exploration app for Tbilisi, Rustavi and Batumi: daily map-based quests at three difficulty levels, photo proof, streaks, badges and a leaderboard. React frontend with an ASP.NET Core backend, EF Core, SQL Server and Google sign-in.',
+  lanternDesc: 'A gamified city-exploration app for Tbilisi: three new map quests near you every day at three difficulty levels, proven with a photo the server checks (GPS distance, reused-photo detection), plus streaks, weekly and season rankings and free walking tours. React + TypeScript frontend on Vercel, ASP.NET Core API in Docker with EF Core and PostgreSQL (Supabase).',
   railwayDesc: 'A train ticket booking app built with Angular 21: routes and schedules, seat selection per wagon, a full JWT auth flow with token refresh, route guards and an HTTP interceptor.',
   veloceDesc: 'An interactive 3D car catalog with 21 models: open the doors, sit inside, tune the car and test-drive it on three tracks. C# backend (ASP.NET Core, SQL Server) with accounts, a shared leaderboard and an admin panel.',
 };
