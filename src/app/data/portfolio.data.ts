@@ -40,6 +40,7 @@ export const skills: Skill[] = [
   { name: 'VS Code',       category: 'Tools' },
   { name: 'Visual Studio', category: 'Tools' },
   { name: 'n8n',           category: 'Tools' },
+  { name: 'Claude Code',   category: 'Tools' },
 ];
 
 export const projects: Project[] = [
