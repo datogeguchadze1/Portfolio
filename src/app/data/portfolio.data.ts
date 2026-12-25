@@ -5,7 +5,7 @@ export interface Skill {
 
 export interface Project {
   title: string;
-  descKey: 'lanternDesc' | 'veloceDesc' | 'railwayDesc' | 'shopDesc' | 'weatherDesc' | 'everestDesc';
+  descKey: 'lanternDesc' | 'codecraftDesc' | 'veloceDesc' | 'railwayDesc' | 'shopDesc' | 'weatherDesc' | 'everestDesc';
   tags: string[];
   liveUrl?: string;
   repoUrl?: string;
@@ -51,6 +51,15 @@ export const projects: Project[] = [
     localImage: 'lantern-preview.png',
     tags: ['React', 'TypeScript', 'ASP.NET Core', 'EF Core', 'PostgreSQL', 'Docker'],
     accent: 'mixed',
+  },
+  {
+    title: 'CodeCraft',
+    descKey: 'codecraftDesc',
+    tags: ['Next.js', 'React', 'TypeScript', 'Supabase', 'PostgreSQL', 'Tailwind CSS'],
+    liveUrl: 'https://codecraft-kappa-ten.vercel.app/',
+    repoUrl: 'https://github.com/datogeguchadze1/LR',
+    localImage: 'codecraft-preview.png',
+    accent: 'violet',
   },
   {
     title: 'VELOCE Garage',

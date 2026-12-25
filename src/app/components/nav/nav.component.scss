@@ -75,7 +75,7 @@
   }
 }
 
-.menu-btn {
+.toggle-btn.menu-btn { // must outrank .toggle-btn's display: flex below
   @media (min-width: 768px) {
     display: none;
   }
